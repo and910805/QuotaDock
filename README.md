@@ -1,8 +1,9 @@
 <div align="center">
 
-# Quota PromptDock
+# Quota PromptDock（QuotaDock）
 
-**把 AI 額度、Token 用量與常用指令，收進同一個 Windows 桌面小工具。**
+**在 Windows 桌面查看 Codex 與 Claude Code 的剩餘額度、重置時間與本機 Token 用量。**<br>
+常用指令可一鍵貼上，由你確認後送出。
 
 *A Windows desktop widget for Codex / Claude Code quotas, local token usage and one-click prompts.*
 
@@ -10,7 +11,9 @@
 ![平台：Windows x64](https://img.shields.io/badge/Windows-x64-0B1220)
 [![授權：MIT](https://img.shields.io/badge/License-MIT-334155)](LICENSE)
 
-[**下載最新版本**](https://github.com/and910805/QuotaDock/releases/latest) · [快速開始](#下載與快速開始) · [資料與隱私](#資料與隱私) · [已知限制](#已知限制) · [更新說明](https://github.com/and910805/QuotaDock/releases)
+[**下載 Windows x64 版本**](https://github.com/and910805/QuotaDock/releases/latest) · [快速開始](#下載與快速開始) · [資料與隱私](#資料與隱私) · [已知限制](#已知限制) · [更新說明](https://github.com/and910805/QuotaDock/releases) · [驗證紀錄](驗證紀錄.md)
+
+<sub>下載版無需另裝 Python。Windows 執行檔尚未簽章，請先核對發行來源與版本。<a href="#已知限制">查看更新檢查的限制</a></sub>
 
 <img src="token-preview.png" width="290" alt="Quota PromptDock 主畫面：額度圓環、Codex Token 摘要與常用指令；數字為示範資料">
 <img src="docs/token-details-preview.png" width="500" alt="Codex Token 明細視窗：依模型與推理強度列出輸入、輸出與總量；數字為示範資料">
@@ -27,7 +30,7 @@
 - **用在哪裡**：依模型與推理強度整理本機 Token 紀錄。
 - **少打重複的字**：點一下貼上常用指令，**由你確認後自行送出**。
 
-不需填寫 API Key，下載版也不需安裝 Python。
+不需填寫 API Key。
 
 ## 主要功能
 
@@ -285,7 +288,7 @@ Remove-Item Env:QT_QPA_PLATFORM
 .\build_release.ps1
 ```
 
-打包腳本會先執行測試，通過後才產生 `release/QuotaDock.exe`；發布時由 [GitHub Actions](https://github.com/and910805/QuotaDock/actions) 重跑。測試使用隔離資料與替身，各版本的測試結果與未涵蓋範圍見[驗證紀錄](驗證紀錄.md)。
+打包腳本會先執行測試，通過後才產生 `release/QuotaDock.exe`；發布時由 [GitHub Actions](https://github.com/and910805/QuotaDock/actions) 重跑。測試使用隔離資料與替身，各項測試結果與未涵蓋範圍見[驗證紀錄](驗證紀錄.md)。請依紀錄標明的版本解讀，較早版本的結果無法代表 v1.5.1 已完成相同的實機驗收。
 
 <details>
 <summary>發布新版本</summary>
