@@ -6,22 +6,31 @@
 <h1 align="center">Quota PromptDock</h1>
 <!-- header:end -->
 
-<div align="center">
+<p align="center">
+  在 Windows 桌面查看 Codex 或 Claude Code 的剩餘額度與 Token 用量。<br>
+  點一下就能貼上常用指令。
+</p>
 
-**給使用 Codex 或 Claude Code 的人：在 Windows 桌面上看剩餘額度、Token 用量，點一下貼上常用指令。**
+<p align="center">
+  <a href="https://github.com/and910805/QuotaDock/releases/latest"><img alt="最新正式版" src="https://img.shields.io/github/v/release/and910805/QuotaDock?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&color=35E28A"></a>
+  <img alt="平台：Windows x64" src="https://img.shields.io/badge/Windows-x64-0B1220">
+  <a href="LICENSE"><img alt="授權：MIT" src="https://img.shields.io/badge/License-MIT-334155"></a>
+</p>
 
-[![最新正式版](https://img.shields.io/github/v/release/and910805/QuotaDock?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&color=35E28A)](https://github.com/and910805/QuotaDock/releases/latest)
-![平台：Windows x64](https://img.shields.io/badge/Windows-x64-0B1220)
-[![授權：MIT](https://img.shields.io/badge/License-MIT-334155)](LICENSE)
+<p align="center">
+  <a href="https://github.com/and910805/QuotaDock/releases/latest"><strong>下載程式</strong></a> ·
+  <a href="#下載與快速開始">快速開始</a> ·
+  <a href="docs/guide.md">使用指南</a>
+</p>
 
-<img src="token-preview.png" width="290" alt="主畫面：Codex 剩餘額度圓環、今日 Token 用量與常用指令按鈕（示範資料）">
-<img src="promptdock-preview.png" width="290" alt="隱藏 Token 區塊的主畫面：Codex 與 Claude Code 的剩餘額度、重置時間與常用指令按鈕（示範資料）">
+<p align="center">
+  <img src="token-preview.png" width="290" alt="主畫面：Codex 剩餘額度圓環、今日 Token 用量與常用指令按鈕（示範資料）">
+  <img src="promptdock-preview.png" width="290" alt="隱藏 Token 區塊的主畫面：Codex 與 Claude Code 的剩餘額度、重置時間與常用指令按鈕（示範資料）">
+</p>
 
-<sub>左：顯示 Token 用量。右：隱藏 Token 區塊。圖中數字皆為示範資料，模型名稱不代表支援清單。</sub>
-
-[**下載 Windows 版**](https://github.com/and910805/QuotaDock/releases/latest) · [快速開始](#下載與快速開始) · [使用指南](docs/guide.md)
-
-</div>
+<p align="center">
+  <sub>左：顯示 Token 用量。右：隱藏 Token 區塊。圖中數字皆為示範資料，模型名稱不代表支援清單。</sub>
+</p>
 
 *A small Windows desktop widget that shows your remaining Codex and Claude Code quota, adds up token usage from local logs, and pastes saved prompts with one click. It never presses Enter for you. The interface and documentation are in Traditional Chinese.*
 
@@ -50,14 +59,20 @@
 - **常用指令**：內建 11 個，可自行新增、修改、刪除與排序。
 - **桌面小工具**：可置頂、收成側邊懸浮圖示、縮放 75%～150%，也可設定開機啟動（預設關閉）。
 
-<img src="docs/token-details-preview.png" width="640" alt="Codex Token 明細視窗：各模型與推理強度的輸入、輸出與總量（示範資料）">
+<p align="center">
+  <img src="docs/token-details-preview.png" width="640" alt="Codex Token 明細視窗：各模型與推理強度的輸入、輸出與總量（示範資料）">
+</p>
 
-<sub>Token 明細視窗，數字為示範資料。</sub>
+<p align="center">
+  <sub>Token 明細視窗，數字為示範資料。</sub>
+</p>
 
 <details>
-<summary>看數字更新時的滾動動畫（示範資料）</summary>
+<summary><strong>看數字更新時的滾動動畫（示範資料）</strong></summary>
 
-<img src="docs/odometer-preview.gif" width="340" alt="百分比與 Token 數字更新時的滾動動畫（示範資料）">
+<p align="center">
+  <img src="docs/odometer-preview.gif" width="340" alt="百分比與 Token 數字更新時的滾動動畫（示範資料）">
+</p>
 
 </details>
 
