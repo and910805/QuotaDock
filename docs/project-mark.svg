@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>QuotaDock</title>
+  <style>
+    svg { fill: #17212D; color: #009278 }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #E6EDF3; color: #33DBB6 }
+    }
+  </style>
+  <path d="M22 3v9a12 12 0 1 0 13.8 14H45a21 21 0 0 1-3.5 9.5L47 41l-6 6-5.5-5.5A21 21 0 1 1 22 3Z"/>
+  <path fill="currentColor" d="M26 3a21 21 0 0 1 19 19h-9.2A12 12 0 0 0 26 12Z"/>
+</svg>
